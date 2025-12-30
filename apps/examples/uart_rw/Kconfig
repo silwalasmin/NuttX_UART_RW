@@ -1,0 +1,3 @@
+config EXAMPLES_UART_RW
+	tristate "UART Read Write Example"
+	default n
